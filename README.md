@@ -16,7 +16,7 @@
   <a href="mailto:anupampatil9@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://drive.google.com/file/d/1WvjmN2O5wi5_eFoWM9_ae-PoZjDIurqE/view?usp=drive_link" target="_blank">
+  <a href="https://drive.google.com/file/d/1SS708q0Oc998Ge_0DJHNM0Kt-c4zgdjp/view?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" alt="Resume" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=patilanupam&style=for-the-badge&color=58A6FF" alt="Profile Views" />
@@ -186,7 +186,7 @@ class AnupamPatil:
   <a href="mailto:anupampatil9@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail" />
   </a>
-  <a href=" target=<"blank">
+  <a href="https://drive.google.com/file/d/1SS708q0Oc998Ge_0DJHNM0Kt-c4zgdjp/view?usp=sharing target="_blank">
     <img src="https://img.shields.io/static/v1?message=Resume&logo=google-drive&label=&color=4285F4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="resume" />
   </a>
   <a href="https://medium.com/" target="_blank">
