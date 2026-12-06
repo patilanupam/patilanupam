@@ -30,26 +30,26 @@
 class AnupamPatil:
     def __init__(self):
         self.name        = "Anupam Patil"
-        self.role        = "AI / GenAI Engineer"
+        self.role        = "AI Agents Engineerr"
         self.email       = "anupampatil9@gmail.com"
 
     @property
     def currently(self):
         return {
-            "building" : ["Agentic LLM", "RAG Pipelines", "Custom Chatbots"],
-            "learning" : ["Multi-Agent Workflows", "LLM Governance"],
-            "ask_me"   : ["Azure Cloud", "GenAI", "Python", "FastAPI"],
+            "building" : ["Agentic LLM", "Data Pipelines", "Loops"],
+            "learning" : ["Loops", "Software Garage"],
+            "ask_me"   : ["Applied AI", "Cloud", "GenAI", "Python", "FastAPI"],
         }
 
     def fun_fact(self):
-        return "I turn messy data into intelligent, real-world impact 🚀"
+        return "I perform actions on data in order to make it machine compliant"
 ```
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🤖 AI / ML / GenAI
+### 🤖 AI / ML / Data
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
