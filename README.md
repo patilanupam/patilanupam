@@ -4,7 +4,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/patilanupam">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Multi-Agents Architecture;Databricks+%7C+Azure+AI+Foundry+%7C+LangGraph+%E2%98%81%EF%B8%8F;Validation+Agents+%F0%9F%93%A6;Agent+Loops+%7C+Swarms+%7C+Codex+Workflows+%F0%9F%94%81" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Multi-Agent+Architectures;Databricks+%7C+Azure+AI+Foundry+%7C+LangGraph+%E2%98%81%EF%B8%8F;Validation+Agents+%F0%9F%93%A6;Agent+Loops+%7C+Swarms+%7C+Codex+Workflows+%F0%9F%94%81" alt="Typing SVG" />
   </a>
 </p>
 
