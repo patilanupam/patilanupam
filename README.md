@@ -186,7 +186,7 @@ class AnupamPatil:
   <a href="mailto:anupampatil9@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail" />
   </a>
-  <a href="[https://drive.google.com/file/d/1SS708q0Oc998Ge_0DJHNM0Kt-c4zgdjp/view?usp=sharing](https://drive.google.com/file/d/1SS708q0Oc998Ge_0DJHNM0Kt-c4zgdjp/view?usp=sharing)" target="_blank">
+  <a href="[https://drive.google.com/file/d/1SS708q0Oc998Ge_0DJHNM0Kt-c4zgdjp/view?usp=sharing](https://drive.google.com/file/d/1SS708q0Oc998Ge_0DJHNM0Kt-c4zgdjp/view?usp=sharing)" target="(https://drive.google.com/file/d/1SS708q0Oc998Ge_0DJHNM0Kt-c4zgdjp/view?usp=sharing)">
     <img src="https://img.shields.io/static/v1?message=Resume&logo=google-drive&label=&color=4285F4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="resume" />
   </a>
   <a href="https://medium.com/" target="_blank">
