@@ -56,7 +56,7 @@ class AnupamPatil:
   <img src="https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude_Loops-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Codex_Workflows-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Multi-Agents6E40C9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Multi_Agents-6E40C9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
